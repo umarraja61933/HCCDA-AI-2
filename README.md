@@ -2,8 +2,8 @@
 
 | | |
 |---|---|
-| **Name** | Khurram Shahzad |
-| **Roll number** | YOUR ROLL NUMBER |
+| **Name** | Amna Hafeez |
+| **Roll number** | 02 |
 | **Class** | HCCDA-AI, Batch 02 |
 
 ## What it does
